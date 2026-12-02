@@ -3,3 +3,4 @@ result-*
 .direnv
 .logos-basecamp-dev
 *.lgx
+verifier/out/
